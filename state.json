@@ -336,6 +336,14 @@
       "tipo": "Parecer Tecnico",
       "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/lei-do-bem/noticias/parecer-tecnico-ano-base-2022/informacoes-sobre-parecere-tecnicos-publicacoes-anteriores_2022.zip"
     },
+    "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/lei-do-bem/noticias/parecer-tecnico-contestacao-ano-base-2021/publicacao-lei-do-bem-15-lote-rec-adm-ab-2021.pdf": {
+      "nome": "15º lote do Parecer Técnico (recurso administrativo) - ANO-BASE 2021",
+      "data": "28/12/2026",
+      "ano_base": "2021",
+      "lote": 15,
+      "tipo": "Recurso administrativo",
+      "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/lei-do-bem/noticias/parecer-tecnico-contestacao-ano-base-2021/publicacao-lei-do-bem-15-lote-rec-adm-ab-2021.pdf"
+    },
     "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/lei-do-bem/noticias/parecer-tecnico-contestacao-ano-base-2021/publicacao-14-lote-recurso-adm-2021.pdf": {
       "nome": "14º lote do Parecer Técnico (recurso administrativo) - ANO-BASE 2021",
       "data": "21/12/2026",
